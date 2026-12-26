@@ -1,5 +1,7 @@
 # IndieStack — Dependency Guardrail for AI Coding Agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pattyboi101-indiestack-24a1027b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pattyboi101-indiestack-24a1027b)
+
 Before your AI installs a package, IndieStack checks if it actually exists, isn't a typosquat, and isn't deprecated. Before it writes infrastructure from scratch, IndieStack finds an existing tool that already does it. 8,000+ packages tracked, npm + PyPI live validation, 422 migration paths from real GitHub data.
 
 <!-- mcp-name: io.github.Pattyboi101/indiestack -->
